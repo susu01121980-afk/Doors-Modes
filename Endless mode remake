@@ -1,0 +1,220 @@
+require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("you executed the script",true)
+wait(2) require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("Credit to zeveld for making endless doors",true)
+wait(2) require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("credit to samy for making the remake version of endless mode",true)
+ 
+-- Claim
+coroutine.wrap(function()
+    while true do
+        wait(750)
+        game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+          if workspace:FindFirstChild("SeekMoving") or workspace.CurrentRooms:FindFirstChild("50") then
+          return
+    end
+        --loadstring(game:HttpGet("https://raw.githubusercontent.com/check78/Entities/main/Claim%20v4.txt"))()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/DripCapybara/Doors-Mode-Remakes/refs/heads/main/Claim.lua"))()
+if clam == false then
+wait(3)
+clam = true
+local Achievements = loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
+
+-- Creates and displays your custom achievement
+Achievements({
+    Title = "In Sight.",
+    Desc = "Encounter Claim.",
+    Reason = " ",
+    Image = GitPNG("https://github.com/check78/entity-images/blob/main/InSight.png?raw=true","Im_Not_Playing_These_Games"),
+})
+end
+    end
+end)()
+
+-- Phil
+coroutine.wrap(function()
+    while true do
+        wait(1500)
+        game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+        local Phil = Instance.new("Part")
+Phil.Anchored = true
+Phil.CanCollide = false
+Phil.Parent = workspace
+Phil.Transparency = 1
+
+local face = game:GetObjects("rbxassetid://10736929559")[1]
+face.Parent = Phil
+face.ImageLabel.Image = GitPNG("https://github.com/check78/entity-images/blob/main/Untitled241_20230322155244.png?raw=true","phil")
+
+local num=0
+
+if currentLoadedRoom:FindFirstChild("Nodes") then
+   num = math.floor(#currentLoadedRoom.Nodes:GetChildren()/2)
+end
+
+Phil.CFrame=(
+	num==0 and currentLoadedRoom[currentLoadedRoom.Name] or currentLoadedRoom.Nodes[num]
+).CFrame + Vector3.new(0, 5, 0)
+
+ 
+wait(1)
+ModuleEvents = require(game:GetService("ReplicatedStorage").ClientModules.Module_Events)
+ModuleEvents.shatter(workspace.CurrentRooms[game:GetService("ReplicatedStorage").GameData.LatestRoom.Value])
+    Phil.CFrame = CFrame.new(0, 0, 35000)
+		local CameraShaker = require(game.ReplicatedStorage.CameraShaker)
+		local camara = game.Workspace.CurrentCamera
+		local camShake = CameraShaker.new(Enum.RenderPriority.Camera.Value, function(shakeCf)
+			camara.CFrame = camara.CFrame * shakeCf
+		end)
+		local camara = game.Workspace.CurrentCamera
+		local camShake = CameraShaker.new(Enum.RenderPriority.Camera.Value, function(shakeCf)
+			camara.CFrame = camara.CFrame * shakeCf
+		end)
+		camShake:Start()
+		camShake:ShakeOnce(100,50,0.5,0.5)
+        local roast = Instance.new("Sound")
+    roast.Parent = workspace
+    roast.Name = "Break2"
+    roast.SoundId = "rbxassetid://6737582037"
+    roast.Volume = 1
+    local roast1 = Instance.new("Sound")
+    roast1.Parent = workspace
+    roast1.Name = "Break1"
+    roast1.SoundId = "rbxassetid://9103909576"
+    roast1.Volume = 1
+    local roast2 = Instance.new("Sound")
+    roast2.Parent = workspace
+    roast2.Name = "Break2"
+    roast2.SoundId = "rbxassetid://5961220911"
+    roast2.Volume = 1
+    roast2:Play()
+    roast1:Play()
+    roast:Play()
+	local tweeninfo = TweenInfo.new(0.5)
+	local info = {Color = Color3.new(0, 0, 0)}
+	for i,v in pairs(workspace.CurrentRooms[game:GetService("ReplicatedStorage").GameData.LatestRoom.Value]:GetDescendants()) do
+		if v:IsA("Light") then
+			game.TweenService:Create(v,tweeninfo,info):Play()
+			if v.Parent.Name == "LightFixture" then
+				game.TweenService:Create(v.Parent,tweeninfo,info):Play()
+			end
+		end
+	end
+workspace.CurrentRooms[game.ReplicatedStorage.GameData.LatestRoom.Value].Assets.Rug:Destroy()
+room = game:GetService("ReplicatedStorage").GameData.LatestRoom.Value
+for i, v in pairs(workspace.CurrentRooms[room].Parts:GetChildren()) do 
+	if v.Name == "Wall" then
+		v.Material = "Limestone"
+		v.Color = Color3.new(0, 0, 0)
+			if v:FindFirstChild("Wallpaper") ~= nil then
+			v.Wallpaper:Destroy()
+			end
+	end
+end
+for i, v in pairs(workspace.CurrentRooms[room].Parts.DropCeiling:GetChildren()) do 
+	if v.Name == "Ceiling" then
+		v.Material = "Limestone"
+		v.Color = Color3.new(0, 0, 0)
+	end
+end
+for i, v in pairs(workspace.CurrentRooms[room].Parts.DropCeiling.Model:GetChildren()) do 
+	v.Material = "Limestone"
+	v.Color = Color3.new(0, 0, 0)
+end
+    for i,v in pairs(workspace.CurrentRooms[game.ReplicatedStorage.GameData.LatestRoom.Value].Parts:GetDescendants()) do
+  if v:IsA("BasePart") and game.ReplicatedStorage.GameData.LatestRoom.Value < 90 then
+        v.Material = Enum.Material.Limestone
+        v.Color = Color3.new(0, 0, 0) -- sets the color
+        end
+    end
+    
+  
+        if phil == false then
+        wait(3)
+        phil = true
+local Achievements = loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
+
+-- Creates and displays your custom achievement
+Achievements({
+    Title = "I can't see anything!",
+    Desc = "Encounter Phil.",
+    Reason = " ",
+    Image = GitPNG("https://github.com/check78/worldcuuuup/blob/main/PhilStone.png?raw=true","philbadge"),
+})
+end
+    end
+end)()
+
+-- Rebound
+coroutine.wrap(function()
+    while true do
+        wait(350)
+        game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+          if workspace:FindFirstChild("SeekMoving") or workspace.CurrentRooms:FindFirstChild("50") then
+          return
+    end
+        wait(1.5)
+--loadstring(game:HttpGet("https://raw.githubusercontent.com/check78/Entities/main/reboundv2.txt"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/eoyoustme/ohh/refs/heads/main/Rebound%20Endless"))()
+if reb == false then
+wait(3)
+reb = true
+local Achievements = loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
+
+-- Creates and displays your custom achievement
+--Achievements.Get({
+Achievements({
+    Title = "I Always Come Back.",
+    Desc = "Encounter Rebound.",
+    Reason = " ",
+    Image = GitPNG("https://github.com/check78/entity-images/blob/main/cookiemonster.png?raw=true","boundbadgev2"),
+})
+end
+    end
+end)()
+
+-- Matcher
+coroutine.wrap(function()
+    while true do
+        wait(150)
+        game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+          if workspace:FindFirstChild("SeekMoving") or workspace.CurrentRooms:FindFirstChild("50") then
+          return
+    end
+        wait(0.3)
+        --loadstring(game:HttpGet("https://raw.githubusercontent.com/check78/Entities/main/Matcher.txt"))()
+        loadstring(game:HttpGet("https://pastebin.com/raw/XzuW1A1p"))()
+        if mat == false then
+        wait(3)
+        mat = true
+local Achievements = loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
+
+-- Creates and displays your custom achievement
+--Achievements.Get({
+Achievements({
+    Title = "No match for me!",
+    Desc = "Encounter Matcher.",
+    Reason = " ",
+    Image = GitPNG("https://github.com/check78/worldcuuuup/blob/main/MatchBadge.png?raw=true","matchbadge"),
+})
+end
+    end
+end)()
+
+-- Greed
+coroutine.wrap(function()
+    while true do
+        wait(450)
+        game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+          if workspace:FindFirstChild("SeekMoving") or workspace.CurrentRooms:FindFirstChild("50") then
+          return
+    end
+        
+local ded = false
+local gone = false
+
+local sound = Instance.new("Sound",game.Lighting)
+sound.SoundId = "rbxassetid://166047422"
+sound.Volume = 5
+sound:Play()
+
+if game.Players.LocalPlayer.Character.Humanoid.Health<=0 then
+   ded = true
+end
